@@ -254,10 +254,12 @@ p{
       document.cookie = "city=0;"+expires+";path=/";
       break;
     }
+    document.querySelector("body").style.backgroundColor = "#FFFFFF";
+    document.querySelector("body").style.visibility = "visible";
   }
 </script>
 
-<body bgcolor="#FFFFFF" onload="zoom()">
+<body bgcolor="#313A3D" visibility="hidden" onload="zoom()">
 
 <div id="infobox" onclick="displayInfo('none')"> 
   <p> Long ago, it may have been a star supporting billions of intelligent life forms, but today the BLACK HOLE is just a swirling vacuity, drawing in dust and debris. Better not get too close. Contact with this thing almost certainly means an eternally early grave.</p>

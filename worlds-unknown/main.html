@@ -92,10 +92,13 @@
   </audio>
 
     <div class="wrapper">
-      <iframe id="frame" src="./blackhole.html" scrolling="no" marginheight="1" marginwidth="1">
+      <iframe id="frame" src="./blackhole.html" scrolling="no" marginheight="1" marginwidth="1" onload="document.getElementById('loadtext').style = 'display: none;';" >
         <p>Your browser does not support iframes.</p>
       </iframe>
-      <p style="text-align:right;font-family:verdana;font-size:10px;"><a onclick="resetAll()" href="javascript:void(0);">[click here to reset]</a></p>
+      <p style="text-align:left;font-family:verdana;font-size:10px;z-index:10;position:absolute;" id="loadtext">Loading...</p>
+      <p style="text-align:right;font-family:verdana;font-size:10px;">
+        <a onclick="resetAll()" href="javascript:void(0);">[click here to reset]</a>
+      </p>
     </div>
 </div>
 </body>

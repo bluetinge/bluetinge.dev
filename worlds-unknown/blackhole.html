@@ -255,11 +255,11 @@ p{
       break;
     }
     document.querySelector("body").style.backgroundColor = "#FFFFFF";
-    document.querySelector("body").style.visibility = "visible";
+    document.getElementById("main").style.visibility = "visible";
   }
 </script>
 
-<body bgcolor="#313A3D" onload="zoom()">
+<body bgcolor="#313A3D" onload="zoom()" >
 
 <div id="infobox" onclick="displayInfo('none')"> 
   <p> Long ago, it may have been a star supporting billions of intelligent life forms, but today the BLACK HOLE is just a swirling vacuity, drawing in dust and debris. Better not get too close. Contact with this thing almost certainly means an eternally early grave.</p>
@@ -268,7 +268,7 @@ p{
   <p style="text-align: center;">The VOID beckons you.</p>
 </div>
 
-<div class ="center" id="main"> <!-- onclick = "location.href = './planet1.html';"top: 15%; top: -15% ;top: 20%; top: 0%;-->
+<div class ="center" id="main" style="visibility: hidden;"> <!-- onclick = "location.href = './planet1.html';"top: 15%; top: -15% ;top: 20%; top: 0%;-->
 
   <script>
     function displayInfo(display){ <!--block or none -->
@@ -290,7 +290,7 @@ p{
   
   <img class="planet" id="planet1" src="./planet.png" style="--offset: 220px; animation-name: rotateRight1; animation-duration: 300s; " onmousedown="location.href = './planet1.html';">
   <img class="planet" id="planet2" src="./planet.png" style="--offset: 180px; animation-name: rotateRight2; animation-duration: 60s;" onmousedown="location.href = './planet4.html';">
-  <img class="planet" id="planet3" src="./planettiny.png" style="--offset: 135px; animation-name: rotateRight3; animation-duration: 10s;" onmousedown="location.href = './planet2.html';"  onpointerdown="location.href = './planet2.html';">
+  <img class="planet" id="planet3" src="./planettiny.png" style="--offset: 135px; animation-name: rotateRight3; animation-duration: 10s;" onmousedown="location.href = './planet2.html';"  onpointerenter="if (event.pointerType != 'mouse') location.href = './planet2.html';">
   <img class="planet" id="planet4" src="./planetbig.png" style="--offset: 500px; animation-name: rotateLeft;animation-duration: 100s;" onmousedown="location.href = './planet3.html';">
 
   
